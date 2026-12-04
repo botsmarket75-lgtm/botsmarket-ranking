@@ -1,6 +1,6 @@
 {
-  "date": "20261203",
-  "prev_date": "20261202",
+  "date": "20261204",
+  "prev_date": "20261203",
   "methodology": {
     "formula": "score = round(0.70*(base + market_delta) + 0.30*agentic) with daily cap ±2",
     "market_delta": "Google News RSS + Central Signals RSS (G2/Gartner/Forrester/TrustRadius), weighted stronger",
@@ -14,14 +14,46 @@
       "score": 92,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
-        "recent": 24,
-        "pos": 23,
+        "mentions": 50,
+        "recent": 26,
+        "pos": 24,
         "neg": 3,
-        "centralHits": 47
+        "centralHits": 42
       },
       "rank": 1,
       "delta_rank": 0
+    },
+    {
+      "name": "Oracle",
+      "website": "https://www.oracle.com",
+      "category": "Enterprise Platforms",
+      "score": 90,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 49,
+        "recent": 26,
+        "pos": 35,
+        "neg": 2,
+        "centralHits": 46
+      },
+      "rank": 2,
+      "delta_rank": 1
+    },
+    {
+      "name": "Salesforce",
+      "website": "https://www.salesforce.com",
+      "category": "Enterprise Platforms",
+      "score": 90,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 49,
+        "recent": 23,
+        "pos": 21,
+        "neg": 1,
+        "centralHits": 37
+      },
+      "rank": 3,
+      "delta_rank": 1
     },
     {
       "name": "ServiceNow",
@@ -30,46 +62,14 @@
       "score": 89,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 41,
-        "recent": 25,
-        "pos": 29,
-        "neg": 0,
-        "centralHits": 19
-      },
-      "rank": 2,
-      "delta_rank": 2
-    },
-    {
-      "name": "Oracle",
-      "website": "https://www.oracle.com",
-      "category": "Enterprise Platforms",
-      "score": 88,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 3,
-      "delta_rank": -1
-    },
-    {
-      "name": "Salesforce",
-      "website": "https://www.salesforce.com",
-      "category": "Enterprise Platforms",
-      "score": 88,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
+        "mentions": 38,
+        "recent": 24,
+        "pos": 25,
+        "neg": 1,
+        "centralHits": 15
       },
       "rank": 4,
-      "delta_rank": -1
+      "delta_rank": -2
     },
     {
       "name": "SAP",
@@ -79,10 +79,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 25,
-        "pos": 55,
+        "recent": 24,
+        "pos": 38,
         "neg": 2,
-        "centralHits": 43
+        "centralHits": 33
       },
       "rank": 5,
       "delta_rank": 0
@@ -96,9 +96,9 @@
       "market_meta": {
         "mentions": 50,
         "recent": 25,
-        "pos": 22,
+        "pos": 25,
         "neg": 1,
-        "centralHits": 16
+        "centralHits": 18
       },
       "rank": 6,
       "delta_rank": 0
@@ -111,10 +111,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 12,
-        "pos": 41,
+        "recent": 17,
+        "pos": 38,
         "neg": 0,
-        "centralHits": 34
+        "centralHits": 33
       },
       "rank": 7,
       "delta_rank": 0
@@ -127,8 +127,8 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 17,
-        "pos": 28,
+        "recent": 20,
+        "pos": 37,
         "neg": 0,
         "centralHits": 40
       },
@@ -143,10 +143,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 27,
-        "pos": 37,
+        "recent": 25,
+        "pos": 36,
         "neg": 1,
-        "centralHits": 34
+        "centralHits": 31
       },
       "rank": 9,
       "delta_rank": 0
@@ -160,9 +160,9 @@
       "market_meta": {
         "mentions": 50,
         "recent": 25,
-        "pos": 22,
-        "neg": 1,
-        "centralHits": 18
+        "pos": 28,
+        "neg": 0,
+        "centralHits": 24
       },
       "rank": 10,
       "delta_rank": 0
@@ -174,11 +174,11 @@
       "score": 84,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 33,
-        "recent": 3,
-        "pos": 15,
+        "mentions": 37,
+        "recent": 5,
+        "pos": 14,
         "neg": 1,
-        "centralHits": 4
+        "centralHits": 6
       },
       "rank": 11,
       "delta_rank": 0
@@ -191,13 +191,45 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 3,
-        "pos": 33,
+        "recent": 4,
+        "pos": 28,
         "neg": 0,
-        "centralHits": 34
+        "centralHits": 31
       },
       "rank": 12,
       "delta_rank": 0
+    },
+    {
+      "name": "Google Vertex AI Agent Builder",
+      "website": "https://cloud.google.com/vertex-ai",
+      "category": "Agentic Platforms / Frameworks",
+      "score": 84,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 49,
+        "recent": 0,
+        "pos": 22,
+        "neg": 1,
+        "centralHits": 21
+      },
+      "rank": 13,
+      "delta_rank": 4
+    },
+    {
+      "name": "AWS Bedrock Agents",
+      "website": "https://aws.amazon.com/bedrock/",
+      "category": "Agentic Platforms / Frameworks",
+      "score": 84,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 16,
+        "pos": 26,
+        "neg": 0,
+        "centralHits": 3
+      },
+      "rank": 14,
+      "delta_rank": 4
     },
     {
       "name": "Anthropic",
@@ -208,12 +240,28 @@
       "market_meta": {
         "mentions": 50,
         "recent": 25,
-        "pos": 26,
-        "neg": 4,
-        "centralHits": 20
+        "pos": 27,
+        "neg": 3,
+        "centralHits": 19
       },
-      "rank": 13,
-      "delta_rank": 2
+      "rank": 15,
+      "delta_rank": -2
+    },
+    {
+      "name": "UiPath",
+      "website": "https://www.uipath.com",
+      "category": "Ops / Automation / RPA / iPaaS",
+      "score": 83,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 20,
+        "pos": 23,
+        "neg": 0,
+        "centralHits": 22
+      },
+      "rank": 16,
+      "delta_rank": 5
     },
     {
       "name": "Semantic Kernel",
@@ -224,12 +272,12 @@
       "market_meta": {
         "mentions": 28,
         "recent": 0,
-        "pos": 11,
+        "pos": 13,
         "neg": 0,
         "centralHits": 2
       },
-      "rank": 14,
-      "delta_rank": 3
+      "rank": 17,
+      "delta_rank": -3
     },
     {
       "name": "Automation Anywhere",
@@ -238,14 +286,46 @@
       "score": 82,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 37,
-        "recent": 3,
-        "pos": 20,
+        "mentions": 46,
+        "recent": 2,
+        "pos": 23,
         "neg": 0,
-        "centralHits": 13
+        "centralHits": 19
       },
-      "rank": 15,
-      "delta_rank": 3
+      "rank": 18,
+      "delta_rank": -3
+    },
+    {
+      "name": "PEGA",
+      "website": "https://www.pega.com",
+      "category": "Ops / Automation / RPA / iPaaS",
+      "score": 82,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 49,
+        "recent": 6,
+        "pos": 64,
+        "neg": 0,
+        "centralHits": 28
+      },
+      "rank": 19,
+      "delta_rank": 8
+    },
+    {
+      "name": "CrewAI",
+      "website": "https://www.crewai.com",
+      "category": "Agentic Platforms / Frameworks",
+      "score": 82,
+      "market_delta": 5,
+      "market_meta": {
+        "mentions": 26,
+        "recent": 0,
+        "pos": 7,
+        "neg": 1,
+        "centralHits": 1
+      },
+      "rank": 20,
+      "delta_rank": 10
     },
     {
       "name": "LlamaIndex",
@@ -256,44 +336,12 @@
       "market_meta": {
         "mentions": 25,
         "recent": 1,
-        "pos": 9,
+        "pos": 8,
         "neg": 0,
         "centralHits": 0
       },
-      "rank": 16,
-      "delta_rank": 6
-    },
-    {
-      "name": "Google Vertex AI Agent Builder",
-      "website": "https://cloud.google.com/vertex-ai",
-      "category": "Agentic Platforms / Frameworks",
-      "score": 82,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 17,
-      "delta_rank": -4
-    },
-    {
-      "name": "AWS Bedrock Agents",
-      "website": "https://aws.amazon.com/bedrock/",
-      "category": "Agentic Platforms / Frameworks",
-      "score": 82,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 18,
-      "delta_rank": -4
+      "rank": 21,
+      "delta_rank": -5
     },
     {
       "name": "IBM watsonx",
@@ -303,45 +351,45 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 2,
-        "pos": 28,
+        "recent": 4,
+        "pos": 27,
         "neg": 0,
         "centralHits": 38
       },
-      "rank": 19,
-      "delta_rank": 4
+      "rank": 22,
+      "delta_rank": -3
     },
     {
-      "name": "Mistral AI",
-      "website": "https://mistral.ai",
+      "name": "Cohere",
+      "website": "https://cohere.com",
       "category": "Foundation Models / GenAI",
       "score": 82,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 50,
-        "recent": 14,
-        "pos": 25,
-        "neg": 1,
-        "centralHits": 12
-      },
-      "rank": 20,
-      "delta_rank": 5
-    },
-    {
-      "name": "UiPath",
-      "website": "https://www.uipath.com",
-      "category": "Ops / Automation / RPA / iPaaS",
-      "score": 81,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
+        "mentions": 25,
+        "recent": 6,
+        "pos": 9,
         "neg": 0,
         "centralHits": 0
       },
-      "rank": 21,
-      "delta_rank": -5
+      "rank": 23,
+      "delta_rank": 8
+    },
+    {
+      "name": "Intercom",
+      "website": "https://www.intercom.com",
+      "category": "Customer Support / CX",
+      "score": 81,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 34,
+        "recent": 0,
+        "pos": 17,
+        "neg": 0,
+        "centralHits": 6
+      },
+      "rank": 24,
+      "delta_rank": 9
     },
     {
       "name": "Workato",
@@ -350,14 +398,14 @@
       "score": 81,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 41,
+        "mentions": 32,
         "recent": 0,
-        "pos": 24,
+        "pos": 19,
         "neg": 0,
-        "centralHits": 14
+        "centralHits": 10
       },
-      "rank": 22,
-      "delta_rank": 5
+      "rank": 25,
+      "delta_rank": -3
     },
     {
       "name": "Haystack",
@@ -366,14 +414,46 @@
       "score": 81,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 27,
+        "mentions": 30,
         "recent": 0,
-        "pos": 9,
+        "pos": 10,
         "neg": 0,
-        "centralHits": 1
+        "centralHits": 3
       },
-      "rank": 23,
-      "delta_rank": 5
+      "rank": 26,
+      "delta_rank": -3
+    },
+    {
+      "name": "Hugging Face",
+      "website": "https://huggingface.co",
+      "category": "Foundation Models / GenAI",
+      "score": 81,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 11,
+        "pos": 21,
+        "neg": 17,
+        "centralHits": 14
+      },
+      "rank": 27,
+      "delta_rank": 14
+    },
+    {
+      "name": "Dataiku",
+      "website": "https://www.dataiku.com",
+      "category": "Data / AI Platforms",
+      "score": 81,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 49,
+        "recent": 1,
+        "pos": 34,
+        "neg": 0,
+        "centralHits": 17
+      },
+      "rank": 28,
+      "delta_rank": 16
     },
     {
       "name": "Zendesk",
@@ -383,13 +463,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 49,
-        "recent": 2,
+        "recent": 3,
         "pos": 17,
         "neg": 0,
-        "centralHits": 25
+        "centralHits": 23
       },
-      "rank": 24,
-      "delta_rank": 7
+      "rank": 29,
+      "delta_rank": -5
     },
     {
       "name": "SS&C Blue Prism",
@@ -398,14 +478,14 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 30,
+        "mentions": 32,
         "recent": 0,
-        "pos": 21,
+        "pos": 18,
         "neg": 1,
-        "centralHits": 5
+        "centralHits": 6
       },
-      "rank": 25,
-      "delta_rank": 7
+      "rank": 30,
+      "delta_rank": -5
     },
     {
       "name": "MuleSoft",
@@ -414,30 +494,14 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 37,
+        "mentions": 49,
         "recent": 0,
-        "pos": 19,
+        "pos": 27,
         "neg": 0,
-        "centralHits": 17
+        "centralHits": 26
       },
-      "rank": 26,
-      "delta_rank": 7
-    },
-    {
-      "name": "PEGA",
-      "website": "https://www.pega.com",
-      "category": "Ops / Automation / RPA / iPaaS",
-      "score": 80,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 27,
-      "delta_rank": -8
+      "rank": 31,
+      "delta_rank": -5
     },
     {
       "name": "Camunda",
@@ -446,50 +510,34 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 31,
+        "mentions": 30,
         "recent": 0,
-        "pos": 11,
+        "pos": 15,
         "neg": 0,
         "centralHits": 1
       },
-      "rank": 28,
-      "delta_rank": 6
+      "rank": 32,
+      "delta_rank": -4
     },
     {
       "name": "LangGraph",
       "website": "https://langchain-ai.github.io/langgraph/",
       "category": "Agentic Platforms / Frameworks",
       "score": 80,
-      "market_delta": 0,
+      "market_delta": 1,
       "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
+        "mentions": 29,
+        "recent": 3,
+        "pos": 3,
+        "neg": 5,
         "centralHits": 0
       },
-      "rank": 29,
-      "delta_rank": -9
+      "rank": 33,
+      "delta_rank": -4
     },
     {
-      "name": "CrewAI",
-      "website": "https://www.crewai.com",
-      "category": "Agentic Platforms / Frameworks",
-      "score": 80,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 30,
-      "delta_rank": -9
-    },
-    {
-      "name": "Cohere",
-      "website": "https://cohere.com",
+      "name": "Mistral AI",
+      "website": "https://mistral.ai",
       "category": "Foundation Models / GenAI",
       "score": 80,
       "market_delta": 0,
@@ -500,8 +548,8 @@
         "neg": 0,
         "centralHits": 0
       },
-      "rank": 31,
-      "delta_rank": -7
+      "rank": 34,
+      "delta_rank": -14
     },
     {
       "name": "Pinecone",
@@ -510,30 +558,30 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 32,
-        "recent": 0,
-        "pos": 9,
+        "mentions": 30,
+        "recent": 2,
+        "pos": 11,
         "neg": 1,
         "centralHits": 0
       },
-      "rank": 32,
-      "delta_rank": 13
+      "rank": 35,
+      "delta_rank": -3
     },
     {
-      "name": "Intercom",
-      "website": "https://www.intercom.com",
-      "category": "Customer Support / CX",
-      "score": 79,
-      "market_delta": 0,
+      "name": "CrowdStrike",
+      "website": "https://www.crowdstrike.com",
+      "category": "IT Ops / Observability / SecOps",
+      "score": 80,
+      "market_delta": 6,
       "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
+        "mentions": 50,
+        "recent": 27,
+        "pos": 24,
+        "neg": 3,
+        "centralHits": 33
       },
-      "rank": 33,
-      "delta_rank": -7
+      "rank": 36,
+      "delta_rank": 16
     },
     {
       "name": "Freshworks",
@@ -542,14 +590,30 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 47,
+        "mentions": 33,
         "recent": 2,
-        "pos": 22,
-        "neg": 0,
-        "centralHits": 24
+        "pos": 11,
+        "neg": 2,
+        "centralHits": 10
       },
-      "rank": 34,
-      "delta_rank": 2
+      "rank": 37,
+      "delta_rank": -3
+    },
+    {
+      "name": "Freshdesk",
+      "website": "https://www.freshworks.com/freshdesk/",
+      "category": "Customer Support / CX",
+      "score": 79,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 32,
+        "recent": 0,
+        "pos": 6,
+        "neg": 1,
+        "centralHits": 8
+      },
+      "rank": 38,
+      "delta_rank": 16
     },
     {
       "name": "HubSpot Service Hub",
@@ -558,14 +622,14 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 35,
-        "recent": 0,
-        "pos": 18,
+        "mentions": 34,
+        "recent": 1,
+        "pos": 12,
         "neg": 0,
-        "centralHits": 13
+        "centralHits": 12
       },
-      "rank": 35,
-      "delta_rank": 3
+      "rank": 39,
+      "delta_rank": -4
     },
     {
       "name": "Genesys",
@@ -574,14 +638,14 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 48,
-        "recent": 1,
-        "pos": 23,
+        "mentions": 35,
+        "recent": 5,
+        "pos": 14,
         "neg": 0,
-        "centralHits": 24
+        "centralHits": 11
       },
-      "rank": 36,
-      "delta_rank": 3
+      "rank": 40,
+      "delta_rank": -4
     },
     {
       "name": "HubSpot",
@@ -591,13 +655,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 5,
+        "recent": 10,
         "pos": 26,
-        "neg": 0,
-        "centralHits": 29
+        "neg": 1,
+        "centralHits": 28
       },
-      "rank": 37,
-      "delta_rank": 3
+      "rank": 41,
+      "delta_rank": -4
     },
     {
       "name": "Boomi",
@@ -606,14 +670,14 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 41,
-        "recent": 6,
-        "pos": 28,
+        "mentions": 38,
+        "recent": 11,
+        "pos": 25,
         "neg": 0,
-        "centralHits": 18
+        "centralHits": 15
       },
-      "rank": 38,
-      "delta_rank": 3
+      "rank": 42,
+      "delta_rank": -4
     },
     {
       "name": "Informatica",
@@ -623,13 +687,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 6,
-        "pos": 25,
+        "recent": 7,
+        "pos": 26,
         "neg": 0,
         "centralHits": 34
       },
-      "rank": 39,
-      "delta_rank": 3
+      "rank": 43,
+      "delta_rank": -4
     },
     {
       "name": "Workday",
@@ -638,30 +702,30 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
-        "recent": 14,
-        "pos": 33,
+        "mentions": 44,
+        "recent": 18,
+        "pos": 24,
         "neg": 1,
-        "centralHits": 31
+        "centralHits": 33
       },
-      "rank": 40,
-      "delta_rank": 3
+      "rank": 44,
+      "delta_rank": -4
     },
     {
-      "name": "Hugging Face",
-      "website": "https://huggingface.co",
-      "category": "Foundation Models / GenAI",
+      "name": "Celonis",
+      "website": "https://www.celonis.com",
+      "category": "Ops / Automation / RPA / iPaaS",
       "score": 79,
-      "market_delta": 0,
+      "market_delta": 6,
       "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
+        "mentions": 32,
+        "recent": 23,
+        "pos": 19,
         "neg": 0,
-        "centralHits": 0
+        "centralHits": 13
       },
-      "rank": 41,
-      "delta_rank": -12
+      "rank": 45,
+      "delta_rank": 14
     },
     {
       "name": "MongoDB",
@@ -670,14 +734,14 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
+        "mentions": 34,
         "recent": 26,
-        "pos": 13,
-        "neg": 2,
-        "centralHits": 9
+        "pos": 5,
+        "neg": 1,
+        "centralHits": 1
       },
-      "rank": 42,
-      "delta_rank": 4
+      "rank": 46,
+      "delta_rank": -4
     },
     {
       "name": "Confluent",
@@ -687,29 +751,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 1,
+        "recent": 2,
         "pos": 19,
         "neg": 0,
-        "centralHits": 15
+        "centralHits": 16
       },
-      "rank": 43,
-      "delta_rank": 4
-    },
-    {
-      "name": "Dataiku",
-      "website": "https://www.dataiku.com",
-      "category": "Data / AI Platforms",
-      "score": 79,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 44,
-      "delta_rank": -14
+      "rank": 47,
+      "delta_rank": -4
     },
     {
       "name": "Datadog",
@@ -718,14 +766,30 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 46,
-        "recent": 23,
-        "pos": 25,
-        "neg": 3,
+        "mentions": 44,
+        "recent": 25,
+        "pos": 26,
+        "neg": 4,
         "centralHits": 29
       },
-      "rank": 45,
-      "delta_rank": 3
+      "rank": 48,
+      "delta_rank": -3
+    },
+    {
+      "name": "Palo Alto Networks Cortex",
+      "website": "https://www.paloaltonetworks.com/cortex",
+      "category": "IT Ops / Observability / SecOps",
+      "score": 79,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 49,
+        "recent": 5,
+        "pos": 25,
+        "neg": 2,
+        "centralHits": 18
+      },
+      "rank": 49,
+      "delta_rank": 12
     },
     {
       "name": "Tidio",
@@ -734,14 +798,14 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 20,
+        "mentions": 29,
         "recent": 0,
-        "pos": 2,
-        "neg": 0,
+        "pos": 3,
+        "neg": 1,
         "centralHits": 7
       },
-      "rank": 46,
-      "delta_rank": 4
+      "rank": 50,
+      "delta_rank": -4
     },
     {
       "name": "Ada",
@@ -750,14 +814,30 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 43,
-        "recent": 4,
-        "pos": 17,
+        "mentions": 41,
+        "recent": 8,
+        "pos": 16,
         "neg": 0,
-        "centralHits": 11
+        "centralHits": 10
       },
-      "rank": 47,
-      "delta_rank": 4
+      "rank": 51,
+      "delta_rank": -4
+    },
+    {
+      "name": "NICE",
+      "website": "https://www.nice.com",
+      "category": "Customer Support / CX",
+      "score": 78,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 13,
+        "pos": 22,
+        "neg": 0,
+        "centralHits": 23
+      },
+      "rank": 52,
+      "delta_rank": 10
     },
     {
       "name": "Talkdesk",
@@ -767,13 +847,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 49,
-        "recent": 2,
-        "pos": 31,
-        "neg": 0,
-        "centralHits": 19
+        "recent": 1,
+        "pos": 30,
+        "neg": 1,
+        "centralHits": 20
       },
-      "rank": 48,
-      "delta_rank": 5
+      "rank": 53,
+      "delta_rank": -5
     },
     {
       "name": "AutoGPT",
@@ -788,8 +868,8 @@
         "neg": 1,
         "centralHits": 0
       },
-      "rank": 49,
-      "delta_rank": 5
+      "rank": 54,
+      "delta_rank": -5
     },
     {
       "name": "Weaviate",
@@ -798,14 +878,30 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 26,
+        "mentions": 25,
         "recent": 0,
-        "pos": 17,
+        "pos": 14,
         "neg": 0,
         "centralHits": 1
       },
-      "rank": 50,
-      "delta_rank": 5
+      "rank": 55,
+      "delta_rank": -5
+    },
+    {
+      "name": "Elastic",
+      "website": "https://www.elastic.co",
+      "category": "Data / AI Platforms",
+      "score": 78,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 35,
+        "recent": 8,
+        "pos": 14,
+        "neg": 0,
+        "centralHits": 14
+      },
+      "rank": 56,
+      "delta_rank": 12
     },
     {
       "name": "Dynatrace",
@@ -814,30 +910,30 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
-        "recent": 8,
-        "pos": 12,
+        "mentions": 50,
+        "recent": 9,
+        "pos": 10,
         "neg": 1,
         "centralHits": 16
       },
-      "rank": 51,
-      "delta_rank": 6
+      "rank": 57,
+      "delta_rank": -6
     },
     {
-      "name": "CrowdStrike",
-      "website": "https://www.crowdstrike.com",
+      "name": "SentinelOne",
+      "website": "https://www.sentinelone.com",
       "category": "IT Ops / Observability / SecOps",
       "score": 78,
-      "market_delta": 0,
+      "market_delta": 6,
       "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
+        "mentions": 50,
+        "recent": 13,
+        "pos": 36,
+        "neg": 2,
+        "centralHits": 36
       },
-      "rank": 52,
-      "delta_rank": -17
+      "rank": 58,
+      "delta_rank": 13
     },
     {
       "name": "Microsoft Sentinel",
@@ -846,30 +942,14 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 48,
-        "recent": 2,
+        "mentions": 42,
+        "recent": 1,
         "pos": 14,
         "neg": 1,
-        "centralHits": 39
+        "centralHits": 33
       },
-      "rank": 53,
-      "delta_rank": 7
-    },
-    {
-      "name": "Freshdesk",
-      "website": "https://www.freshworks.com/freshdesk/",
-      "category": "Customer Support / CX",
-      "score": 77,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 54,
-      "delta_rank": -17
+      "rank": 59,
+      "delta_rank": -6
     },
     {
       "name": "Five9",
@@ -878,14 +958,78 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 34,
-        "recent": 14,
-        "pos": 11,
+        "mentions": 49,
+        "recent": 9,
+        "pos": 24,
         "neg": 0,
-        "centralHits": 12
+        "centralHits": 15
       },
-      "rank": 55,
-      "delta_rank": 6
+      "rank": 60,
+      "delta_rank": -5
+    },
+    {
+      "name": "LivePerson",
+      "website": "https://www.liveperson.com",
+      "category": "Customer Support / CX",
+      "score": 77,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 41,
+        "recent": 1,
+        "pos": 10,
+        "neg": 0,
+        "centralHits": 5
+      },
+      "rank": 61,
+      "delta_rank": 13
+    },
+    {
+      "name": "Drift",
+      "website": "https://www.drift.com",
+      "category": "Sales / Marketing",
+      "score": 77,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 41,
+        "recent": 3,
+        "pos": 11,
+        "neg": 5,
+        "centralHits": 5
+      },
+      "rank": 62,
+      "delta_rank": 13
+    },
+    {
+      "name": "Conversica",
+      "website": "https://www.conversica.com",
+      "category": "Sales / Marketing",
+      "score": 77,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 25,
+        "recent": 0,
+        "pos": 15,
+        "neg": 0,
+        "centralHits": 1
+      },
+      "rank": 63,
+      "delta_rank": 13
+    },
+    {
+      "name": "Outreach",
+      "website": "https://www.outreach.io",
+      "category": "Sales / Marketing",
+      "score": 77,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 16,
+        "pos": 30,
+        "neg": 0,
+        "centralHits": 32
+      },
+      "rank": 64,
+      "delta_rank": 13
     },
     {
       "name": "TIBCO",
@@ -894,14 +1038,14 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 33,
+        "mentions": 35,
         "recent": 0,
-        "pos": 14,
+        "pos": 11,
         "neg": 1,
-        "centralHits": 14
+        "centralHits": 13
       },
-      "rank": 56,
-      "delta_rank": 10
+      "rank": 65,
+      "delta_rank": -9
     },
     {
       "name": "Zapier",
@@ -910,14 +1054,14 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 35,
-        "recent": 5,
-        "pos": 5,
-        "neg": 0,
-        "centralHits": 6
+        "mentions": 50,
+        "recent": 4,
+        "pos": 8,
+        "neg": 1,
+        "centralHits": 11
       },
-      "rank": 57,
-      "delta_rank": 10
+      "rank": 66,
+      "delta_rank": -9
     },
     {
       "name": "Tray.io",
@@ -928,76 +1072,44 @@
       "market_meta": {
         "mentions": 30,
         "recent": 0,
-        "pos": 10,
-        "neg": 2,
-        "centralHits": 6
+        "pos": 12,
+        "neg": 1,
+        "centralHits": 8
       },
-      "rank": 58,
-      "delta_rank": 11
+      "rank": 67,
+      "delta_rank": -9
     },
     {
-      "name": "Celonis",
-      "website": "https://www.celonis.com",
+      "name": "SAP Signavio",
+      "website": "https://www.signavio.com",
       "category": "Ops / Automation / RPA / iPaaS",
-      "score": 77,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 59,
-      "delta_rank": -15
-    },
-    {
-      "name": "Qdrant",
-      "website": "https://qdrant.tech",
-      "category": "Data / AI Platforms",
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 31,
+        "mentions": 32,
         "recent": 0,
-        "pos": 20,
-        "neg": 2,
-        "centralHits": 32
+        "pos": 42,
+        "neg": 0,
+        "centralHits": 16
       },
-      "rank": 60,
+      "rank": 68,
       "delta_rank": 11
     },
     {
-      "name": "Palo Alto Networks Cortex",
-      "website": "https://www.paloaltonetworks.com/cortex",
-      "category": "IT Ops / Observability / SecOps",
+      "name": "Siemens Insights Hub",
+      "website": "https://www.siemens.com",
+      "category": "OT / IoT / Industry",
       "score": 77,
-      "market_delta": 0,
+      "market_delta": 6,
       "market_meta": {
-        "mentions": 0,
+        "mentions": 25,
         "recent": 0,
-        "pos": 0,
+        "pos": 16,
         "neg": 0,
-        "centralHits": 0
+        "centralHits": 9
       },
-      "rank": 61,
-      "delta_rank": -12
-    },
-    {
-      "name": "NICE",
-      "website": "https://www.nice.com",
-      "category": "Customer Support / CX",
-      "score": 76,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 62,
-      "delta_rank": -10
+      "rank": 69,
+      "delta_rank": 13
     },
     {
       "name": "Sprinklr",
@@ -1006,14 +1118,14 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 34,
-        "recent": 3,
-        "pos": 16,
+        "mentions": 47,
+        "recent": 2,
+        "pos": 25,
         "neg": 0,
-        "centralHits": 12
+        "centralHits": 26
       },
-      "rank": 63,
-      "delta_rank": 10
+      "rank": 70,
+      "delta_rank": -7
     },
     {
       "name": "Salesloft",
@@ -1022,14 +1134,14 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 33,
+        "mentions": 45,
         "recent": 1,
-        "pos": 17,
-        "neg": 3,
-        "centralHits": 6
+        "pos": 23,
+        "neg": 10,
+        "centralHits": 10
       },
-      "rank": 64,
-      "delta_rank": 10
+      "rank": 71,
+      "delta_rank": -7
     },
     {
       "name": "Marketo (Adobe)",
@@ -1038,14 +1150,14 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 33,
+        "mentions": 32,
         "recent": 0,
-        "pos": 15,
+        "pos": 13,
         "neg": 0,
         "centralHits": 10
       },
-      "rank": 65,
-      "delta_rank": 10
+      "rank": 72,
+      "delta_rank": -7
     },
     {
       "name": "Coupa",
@@ -1054,14 +1166,30 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 48,
-        "recent": 0,
-        "pos": 40,
+        "mentions": 35,
+        "recent": 2,
+        "pos": 35,
         "neg": 1,
-        "centralHits": 9
+        "centralHits": 5
       },
-      "rank": 66,
-      "delta_rank": 10
+      "rank": 73,
+      "delta_rank": -7
+    },
+    {
+      "name": "SuperAGI",
+      "website": "https://github.com/TransformerOptimus/SuperAGI",
+      "category": "Agentic Platforms / Frameworks",
+      "score": 76,
+      "market_delta": 2,
+      "market_meta": {
+        "mentions": 9,
+        "recent": 0,
+        "pos": 3,
+        "neg": 2,
+        "centralHits": 0
+      },
+      "rank": 74,
+      "delta_rank": 14
     },
     {
       "name": "Milvus (Zilliz)",
@@ -1070,30 +1198,46 @@
       "score": 76,
       "market_delta": 4,
       "market_meta": {
-        "mentions": 8,
-        "recent": 0,
-        "pos": 6,
+        "mentions": 9,
+        "recent": 1,
+        "pos": 5,
         "neg": 0,
         "centralHits": 0
       },
-      "rank": 67,
-      "delta_rank": 11
+      "rank": 75,
+      "delta_rank": -8
     },
     {
-      "name": "Elastic",
-      "website": "https://www.elastic.co",
+      "name": "Fivetran",
+      "website": "https://www.fivetran.com",
       "category": "Data / AI Platforms",
       "score": 76,
-      "market_delta": 0,
+      "market_delta": 6,
       "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
+        "mentions": 40,
+        "recent": 2,
+        "pos": 18,
+        "neg": 2,
+        "centralHits": 9
       },
-      "rank": 68,
-      "delta_rank": -12
+      "rank": 76,
+      "delta_rank": 13
+    },
+    {
+      "name": "dbt Labs",
+      "website": "https://www.getdbt.com",
+      "category": "Data / AI Platforms",
+      "score": 76,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 32,
+        "recent": 1,
+        "pos": 20,
+        "neg": 0,
+        "centralHits": 9
+      },
+      "rank": 77,
+      "delta_rank": 13
     },
     {
       "name": "New Relic",
@@ -1102,46 +1246,14 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
+        "mentions": 34,
         "recent": 2,
-        "pos": 53,
+        "pos": 41,
         "neg": 6,
-        "centralHits": 17
+        "centralHits": 9
       },
-      "rank": 69,
-      "delta_rank": 12
-    },
-    {
-      "name": "Splunk",
-      "website": "https://www.splunk.com",
-      "category": "IT Ops / Observability / SecOps",
-      "score": 76,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 70,
-      "delta_rank": -12
-    },
-    {
-      "name": "SentinelOne",
-      "website": "https://www.sentinelone.com",
-      "category": "IT Ops / Observability / SecOps",
-      "score": 76,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 71,
-      "delta_rank": -12
+      "rank": 78,
+      "delta_rank": -9
     },
     {
       "name": "PTC ThingWorx",
@@ -1150,14 +1262,62 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 28,
+        "mentions": 31,
+        "recent": 0,
+        "pos": 20,
+        "neg": 0,
+        "centralHits": 3
+      },
+      "rank": 79,
+      "delta_rank": -7
+    },
+    {
+      "name": "Schneider Electric EcoStruxure",
+      "website": "https://www.se.com/ww/en/work/solutions/for-business/ecostruxure/",
+      "category": "OT / IoT / Industry",
+      "score": 76,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 37,
+        "recent": 8,
+        "pos": 18,
+        "neg": 2,
+        "centralHits": 2
+      },
+      "rank": 80,
+      "delta_rank": 11
+    },
+    {
+      "name": "AVEVA",
+      "website": "https://www.aveva.com",
+      "category": "OT / IoT / Industry",
+      "score": 76,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 34,
         "recent": 0,
         "pos": 15,
         "neg": 0,
-        "centralHits": 2
+        "centralHits": 6
       },
-      "rank": 72,
-      "delta_rank": 10
+      "rank": 81,
+      "delta_rank": 11
+    },
+    {
+      "name": "Gorgias",
+      "website": "https://www.gorgias.com",
+      "category": "Customer Support / CX",
+      "score": 75,
+      "market_delta": 5,
+      "market_meta": {
+        "mentions": 20,
+        "recent": 0,
+        "pos": 5,
+        "neg": 0,
+        "centralHits": 1
+      },
+      "rank": 82,
+      "delta_rank": 12
     },
     {
       "name": "Kustomer",
@@ -1167,98 +1327,50 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 2,
-        "pos": 19,
-        "neg": 2,
-        "centralHits": 26
+        "recent": 1,
+        "pos": 21,
+        "neg": 1,
+        "centralHits": 32
       },
-      "rank": 73,
-      "delta_rank": 13
-    },
-    {
-      "name": "LivePerson",
-      "website": "https://www.liveperson.com",
-      "category": "Customer Support / CX",
-      "score": 75,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 74,
-      "delta_rank": -12
-    },
-    {
-      "name": "Drift",
-      "website": "https://www.drift.com",
-      "category": "Sales / Marketing",
-      "score": 75,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 75,
-      "delta_rank": -12
-    },
-    {
-      "name": "Conversica",
-      "website": "https://www.conversica.com",
-      "category": "Sales / Marketing",
-      "score": 75,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 76,
-      "delta_rank": -12
-    },
-    {
-      "name": "Outreach",
-      "website": "https://www.outreach.io",
-      "category": "Sales / Marketing",
-      "score": 75,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 77,
-      "delta_rank": -12
-    },
-    {
-      "name": "n8n",
-      "website": "https://n8n.io",
-      "category": "Ops / Automation / RPA / iPaaS",
-      "score": 75,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 78,
+      "rank": 83,
       "delta_rank": -10
     },
     {
-      "name": "SAP Signavio",
-      "website": "https://www.signavio.com",
-      "category": "Ops / Automation / RPA / iPaaS",
+      "name": "Zoho Desk",
+      "website": "https://www.zoho.com/desk/",
+      "category": "Customer Support / CX",
+      "score": 75,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 1,
+        "pos": 17,
+        "neg": 2,
+        "centralHits": 29
+      },
+      "rank": 84,
+      "delta_rank": 11
+    },
+    {
+      "name": "Apollo.io",
+      "website": "https://www.apollo.io",
+      "category": "Sales / Marketing",
+      "score": 75,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 47,
+        "recent": 0,
+        "pos": 18,
+        "neg": 0,
+        "centralHits": 13
+      },
+      "rank": 85,
+      "delta_rank": 11
+    },
+    {
+      "name": "Qdrant",
+      "website": "https://qdrant.tech",
+      "category": "Data / AI Platforms",
       "score": 75,
       "market_delta": 0,
       "market_meta": {
@@ -1268,8 +1380,8 @@
         "neg": 0,
         "centralHits": 0
       },
-      "rank": 79,
-      "delta_rank": -9
+      "rank": 86,
+      "delta_rank": -26
     },
     {
       "name": "Airbyte",
@@ -1280,12 +1392,12 @@
       "market_meta": {
         "mentions": 29,
         "recent": 0,
-        "pos": 28,
+        "pos": 30,
         "neg": 1,
         "centralHits": 3
       },
-      "rank": 80,
-      "delta_rank": 10
+      "rank": 87,
+      "delta_rank": -7
     },
     {
       "name": "PagerDuty",
@@ -1294,30 +1406,14 @@
       "score": 75,
       "market_delta": 5,
       "market_meta": {
-        "mentions": 31,
-        "recent": 2,
+        "mentions": 30,
+        "recent": 8,
         "pos": 9,
         "neg": 5,
         "centralHits": 1
       },
-      "rank": 81,
-      "delta_rank": 10
-    },
-    {
-      "name": "Siemens Insights Hub",
-      "website": "https://www.siemens.com",
-      "category": "OT / IoT / Industry",
-      "score": 75,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 82,
-      "delta_rank": -10
+      "rank": 88,
+      "delta_rank": -7
     },
     {
       "name": "GE Digital",
@@ -1328,12 +1424,12 @@
       "market_meta": {
         "mentions": 50,
         "recent": 1,
-        "pos": 30,
+        "pos": 31,
         "neg": 0,
         "centralHits": 14
       },
-      "rank": 83,
-      "delta_rank": 9
+      "rank": 89,
+      "delta_rank": -6
     },
     {
       "name": "Emerson AspenTech",
@@ -1342,14 +1438,14 @@
       "score": 75,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 26,
-        "recent": 7,
+        "mentions": 25,
+        "recent": 9,
         "pos": 12,
         "neg": 4,
         "centralHits": 0
       },
-      "rank": 84,
-      "delta_rank": 9
+      "rank": 90,
+      "delta_rank": -6
     },
     {
       "name": "Cisco IoT",
@@ -1360,12 +1456,12 @@
       "market_meta": {
         "mentions": 49,
         "recent": 1,
-        "pos": 26,
+        "pos": 29,
         "neg": 0,
-        "centralHits": 19
+        "centralHits": 18
       },
-      "rank": 85,
-      "delta_rank": 9
+      "rank": 91,
+      "delta_rank": -6
     },
     {
       "name": "Reply.io",
@@ -1374,14 +1470,14 @@
       "score": 74,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 38,
+        "mentions": 37,
         "recent": 0,
         "pos": 12,
         "neg": 0,
-        "centralHits": 15
+        "centralHits": 14
       },
-      "rank": 86,
-      "delta_rank": 9
+      "rank": 92,
+      "delta_rank": -6
     },
     {
       "name": "Klaviyo",
@@ -1390,116 +1486,20 @@
       "score": 74,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 33,
-        "recent": 10,
+        "mentions": 34,
+        "recent": 8,
         "pos": 10,
         "neg": 0,
-        "centralHits": 5
-      },
-      "rank": 87,
-      "delta_rank": 9
-    },
-    {
-      "name": "SuperAGI",
-      "website": "https://github.com/TransformerOptimus/SuperAGI",
-      "category": "Agentic Platforms / Frameworks",
-      "score": 74,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 88,
-      "delta_rank": -11
-    },
-    {
-      "name": "Fivetran",
-      "website": "https://www.fivetran.com",
-      "category": "Data / AI Platforms",
-      "score": 74,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 89,
-      "delta_rank": -10
-    },
-    {
-      "name": "dbt Labs",
-      "website": "https://www.getdbt.com",
-      "category": "Data / AI Platforms",
-      "score": 74,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 90,
-      "delta_rank": -10
-    },
-    {
-      "name": "Schneider Electric EcoStruxure",
-      "website": "https://www.se.com/ww/en/work/solutions/for-business/ecostruxure/",
-      "category": "OT / IoT / Industry",
-      "score": 74,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 91,
-      "delta_rank": -8
-    },
-    {
-      "name": "AVEVA",
-      "website": "https://www.aveva.com",
-      "category": "OT / IoT / Industry",
-      "score": 74,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
-      "rank": 92,
-      "delta_rank": -8
-    },
-    {
-      "name": "Honeywell Forge",
-      "website": "https://www.honeywell.com/us/en/solutions/industrial/iot/honeywell-forge",
-      "category": "OT / IoT / Industry",
-      "score": 74,
-      "market_delta": 6,
-      "market_meta": {
-        "mentions": 32,
-        "recent": 0,
-        "pos": 21,
-        "neg": 0,
-        "centralHits": 1
+        "centralHits": 6
       },
       "rank": 93,
-      "delta_rank": 5
+      "delta_rank": -6
     },
     {
-      "name": "Gorgias",
-      "website": "https://www.gorgias.com",
-      "category": "Customer Support / CX",
-      "score": 73,
+      "name": "Splunk",
+      "website": "https://www.splunk.com",
+      "category": "IT Ops / Observability / SecOps",
+      "score": 74,
       "market_delta": 0,
       "market_meta": {
         "mentions": 0,
@@ -1509,39 +1509,55 @@
         "centralHits": 0
       },
       "rank": 94,
-      "delta_rank": -9
+      "delta_rank": -24
     },
     {
-      "name": "Zoho Desk",
-      "website": "https://www.zoho.com/desk/",
-      "category": "Customer Support / CX",
-      "score": 73,
-      "market_delta": 0,
+      "name": "Rockwell Automation FactoryTalk",
+      "website": "https://www.rockwellautomation.com/en-us/products/software/factorytalk.html",
+      "category": "OT / IoT / Industry",
+      "score": 74,
+      "market_delta": 6,
       "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
+        "mentions": 35,
+        "recent": 4,
+        "pos": 23,
         "neg": 0,
-        "centralHits": 0
+        "centralHits": 4
       },
       "rank": 95,
-      "delta_rank": -8
+      "delta_rank": 3
     },
     {
-      "name": "Apollo.io",
-      "website": "https://www.apollo.io",
-      "category": "Sales / Marketing",
-      "score": 73,
-      "market_delta": 0,
+      "name": "Honeywell Forge",
+      "website": "https://www.honeywell.com/us/en/solutions/industrial/iot/honeywell-forge",
+      "category": "OT / IoT / Industry",
+      "score": 74,
+      "market_delta": 6,
       "market_meta": {
-        "mentions": 0,
+        "mentions": 34,
         "recent": 0,
-        "pos": 0,
+        "pos": 22,
         "neg": 0,
-        "centralHits": 0
+        "centralHits": 4
       },
       "rank": 96,
-      "delta_rank": -8
+      "delta_rank": -3
+    },
+    {
+      "name": "Mailchimp",
+      "website": "https://mailchimp.com",
+      "category": "Sales / Marketing",
+      "score": 73,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 34,
+        "recent": 3,
+        "pos": 4,
+        "neg": 0,
+        "centralHits": 7
+      },
+      "rank": 97,
+      "delta_rank": 2
     },
     {
       "name": "Make (Integromat)",
@@ -1556,30 +1572,14 @@
         "neg": 0,
         "centralHits": 0
       },
-      "rank": 97,
-      "delta_rank": -8
-    },
-    {
-      "name": "Rockwell Automation FactoryTalk",
-      "website": "https://www.rockwellautomation.com/en-us/products/software/factorytalk.html",
-      "category": "OT / IoT / Industry",
-      "score": 72,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
       "rank": 98,
       "delta_rank": -1
     },
     {
-      "name": "Mailchimp",
-      "website": "https://mailchimp.com",
-      "category": "Sales / Marketing",
-      "score": 71,
+      "name": "n8n",
+      "website": "https://n8n.io",
+      "category": "Ops / Automation / RPA / iPaaS",
+      "score": 73,
       "market_delta": 0,
       "market_meta": {
         "mentions": 0,
@@ -1589,18 +1589,18 @@
         "centralHits": 0
       },
       "rank": 99,
-      "delta_rank": 0
+      "delta_rank": -21
     },
     {
       "name": "IFTTT",
       "website": "https://ifttt.com",
       "category": "Ops / Automation / RPA / iPaaS",
-      "score": 69,
-      "market_delta": 0,
+      "score": 71,
+      "market_delta": 5,
       "market_meta": {
-        "mentions": 0,
+        "mentions": 27,
         "recent": 0,
-        "pos": 0,
+        "pos": 6,
         "neg": 0,
         "centralHits": 0
       },
