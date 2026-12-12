@@ -1,6 +1,6 @@
 {
-  "date": "20261211",
-  "prev_date": "20261210",
+  "date": "20261212",
+  "prev_date": "20261211",
   "methodology": {
     "formula": "score = round(0.70*(base + market_delta) + 0.30*agentic) with daily cap ±2",
     "market_delta": "Google News RSS + Central Signals RSS (G2/Gartner/Forrester/TrustRadius), weighted stronger",
@@ -15,9 +15,9 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 28,
-        "pos": 29,
-        "neg": 1,
+        "recent": 27,
+        "pos": 24,
+        "neg": 3,
         "centralHits": 41
       },
       "rank": 1,
@@ -31,10 +31,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 28,
-        "pos": 27,
-        "neg": 1,
-        "centralHits": 48
+        "recent": 27,
+        "pos": 29,
+        "neg": 0,
+        "centralHits": 46
       },
       "rank": 2,
       "delta_rank": 0
@@ -47,9 +47,9 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 20,
-        "pos": 21,
-        "neg": 1,
+        "recent": 21,
+        "pos": 23,
+        "neg": 0,
         "centralHits": 34
       },
       "rank": 3,
@@ -63,8 +63,8 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 21,
-        "pos": 25,
+        "recent": 19,
+        "pos": 20,
         "neg": 0,
         "centralHits": 23
       },
@@ -78,9 +78,9 @@
       "score": 88,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
-        "recent": 20,
-        "pos": 44,
+        "mentions": 50,
+        "recent": 11,
+        "pos": 39,
         "neg": 0,
         "centralHits": 33
       },
@@ -96,8 +96,8 @@
       "market_meta": {
         "mentions": 50,
         "recent": 25,
-        "pos": 22,
-        "neg": 1,
+        "pos": 27,
+        "neg": 3,
         "centralHits": 16
       },
       "rank": 6,
@@ -111,10 +111,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 16,
-        "pos": 35,
+        "recent": 17,
+        "pos": 32,
         "neg": 0,
-        "centralHits": 34
+        "centralHits": 35
       },
       "rank": 7,
       "delta_rank": 0
@@ -127,13 +127,29 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 19,
+        "recent": 18,
         "pos": 34,
-        "neg": 0,
-        "centralHits": 36
+        "neg": 1,
+        "centralHits": 37
       },
       "rank": 8,
       "delta_rank": 0
+    },
+    {
+      "name": "Amazon AWS",
+      "website": "https://aws.amazon.com",
+      "category": "Enterprise Platforms",
+      "score": 87,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 16,
+        "pos": 29,
+        "neg": 1,
+        "centralHits": 33
+      },
+      "rank": 9,
+      "delta_rank": 1
     },
     {
       "name": "Snowflake",
@@ -143,26 +159,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 18,
-        "pos": 24,
+        "recent": 19,
+        "pos": 27,
         "neg": 1,
         "centralHits": 23
-      },
-      "rank": 9,
-      "delta_rank": 1
-    },
-    {
-      "name": "Amazon AWS",
-      "website": "https://aws.amazon.com",
-      "category": "Enterprise Platforms",
-      "score": 85,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
       },
       "rank": 10,
       "delta_rank": -1
@@ -174,9 +174,9 @@
       "score": 84,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 37,
-        "recent": 8,
-        "pos": 11,
+        "mentions": 36,
+        "recent": 6,
+        "pos": 12,
         "neg": 0,
         "centralHits": 7
       },
@@ -191,8 +191,8 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 4,
-        "pos": 30,
+        "recent": 5,
+        "pos": 29,
         "neg": 0,
         "centralHits": 33
       },
@@ -206,7 +206,7 @@
       "score": 84,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 47,
+        "mentions": 48,
         "recent": 0,
         "pos": 22,
         "neg": 0,
@@ -223,8 +223,8 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 10,
-        "pos": 21,
+        "recent": 8,
+        "pos": 20,
         "neg": 0,
         "centralHits": 4
       },
@@ -240,9 +240,9 @@
       "market_meta": {
         "mentions": 50,
         "recent": 25,
-        "pos": 18,
+        "pos": 23,
         "neg": 4,
-        "centralHits": 19
+        "centralHits": 20
       },
       "rank": 15,
       "delta_rank": 0
@@ -255,10 +255,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 49,
-        "recent": 22,
+        "recent": 21,
         "pos": 21,
         "neg": 0,
-        "centralHits": 20
+        "centralHits": 19
       },
       "rank": 16,
       "delta_rank": 0
@@ -271,7 +271,7 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 29,
-        "recent": 1,
+        "recent": 0,
         "pos": 9,
         "neg": 0,
         "centralHits": 1
@@ -302,9 +302,9 @@
       "score": 82,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 44,
+        "mentions": 43,
         "recent": 5,
-        "pos": 19,
+        "pos": 18,
         "neg": 0,
         "centralHits": 16
       },
@@ -320,9 +320,9 @@
       "market_meta": {
         "mentions": 48,
         "recent": 4,
-        "pos": 61,
+        "pos": 58,
         "neg": 0,
-        "centralHits": 33
+        "centralHits": 31
       },
       "rank": 20,
       "delta_rank": 0
@@ -354,10 +354,26 @@
         "recent": 0,
         "pos": 27,
         "neg": 0,
-        "centralHits": 37
+        "centralHits": 36
       },
       "rank": 22,
       "delta_rank": 0
+    },
+    {
+      "name": "Cohere",
+      "website": "https://cohere.com",
+      "category": "Foundation Models / GenAI",
+      "score": 82,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 23,
+        "pos": 18,
+        "neg": 0,
+        "centralHits": 6
+      },
+      "rank": 23,
+      "delta_rank": 11
     },
     {
       "name": "Mistral AI",
@@ -367,13 +383,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 5,
-        "pos": 25,
+        "recent": 7,
+        "pos": 27,
         "neg": 1,
         "centralHits": 16
       },
-      "rank": 23,
-      "delta_rank": 1
+      "rank": 24,
+      "delta_rank": -1
     },
     {
       "name": "Intercom",
@@ -386,10 +402,10 @@
         "recent": 0,
         "pos": 18,
         "neg": 3,
-        "centralHits": 15
+        "centralHits": 14
       },
-      "rank": 24,
-      "delta_rank": 1
+      "rank": 25,
+      "delta_rank": -1
     },
     {
       "name": "Workato",
@@ -398,14 +414,14 @@
       "score": 81,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 40,
-        "recent": 3,
-        "pos": 21,
+        "mentions": 41,
+        "recent": 4,
+        "pos": 20,
         "neg": 1,
-        "centralHits": 15
+        "centralHits": 17
       },
-      "rank": 25,
-      "delta_rank": 1
+      "rank": 26,
+      "delta_rank": -1
     },
     {
       "name": "Haystack",
@@ -414,14 +430,14 @@
       "score": 81,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 28,
-        "recent": 2,
+        "mentions": 27,
+        "recent": 1,
         "pos": 17,
         "neg": 0,
         "centralHits": 1
       },
-      "rank": 26,
-      "delta_rank": 2
+      "rank": 27,
+      "delta_rank": -1
     },
     {
       "name": "Hugging Face",
@@ -431,13 +447,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 49,
-        "recent": 13,
-        "pos": 17,
+        "recent": 9,
+        "pos": 14,
         "neg": 14,
-        "centralHits": 13
+        "centralHits": 11
       },
-      "rank": 27,
-      "delta_rank": 2
+      "rank": 28,
+      "delta_rank": -1
     },
     {
       "name": "Dataiku",
@@ -448,12 +464,12 @@
       "market_meta": {
         "mentions": 47,
         "recent": 1,
-        "pos": 32,
+        "pos": 30,
         "neg": 0,
-        "centralHits": 22
+        "centralHits": 23
       },
-      "rank": 28,
-      "delta_rank": 2
+      "rank": 29,
+      "delta_rank": -1
     },
     {
       "name": "Zendesk",
@@ -462,14 +478,14 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 50,
+        "mentions": 49,
         "recent": 3,
-        "pos": 17,
+        "pos": 18,
         "neg": 1,
         "centralHits": 22
       },
-      "rank": 29,
-      "delta_rank": 2
+      "rank": 30,
+      "delta_rank": -1
     },
     {
       "name": "SS&C Blue Prism",
@@ -478,14 +494,14 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 31,
+        "mentions": 32,
         "recent": 1,
-        "pos": 20,
+        "pos": 17,
         "neg": 1,
         "centralHits": 6
       },
-      "rank": 30,
-      "delta_rank": 2
+      "rank": 31,
+      "delta_rank": -1
     },
     {
       "name": "MuleSoft",
@@ -500,8 +516,8 @@
         "neg": 0,
         "centralHits": 26
       },
-      "rank": 31,
-      "delta_rank": 2
+      "rank": 32,
+      "delta_rank": -1
     },
     {
       "name": "Camunda",
@@ -510,14 +526,14 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 29,
+        "mentions": 30,
         "recent": 0,
         "pos": 12,
         "neg": 0,
         "centralHits": 1
       },
-      "rank": 32,
-      "delta_rank": 2
+      "rank": 33,
+      "delta_rank": -1
     },
     {
       "name": "LangGraph",
@@ -528,28 +544,12 @@
       "market_meta": {
         "mentions": 27,
         "recent": 1,
-        "pos": 3,
+        "pos": 2,
         "neg": 5,
         "centralHits": 0
       },
-      "rank": 33,
-      "delta_rank": -6
-    },
-    {
-      "name": "Cohere",
-      "website": "https://cohere.com",
-      "category": "Foundation Models / GenAI",
-      "score": 80,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
-      },
       "rank": 34,
-      "delta_rank": -11
+      "delta_rank": -1
     },
     {
       "name": "Pinecone",
@@ -558,9 +558,9 @@
       "score": 80,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 30,
-        "recent": 2,
-        "pos": 9,
+        "mentions": 29,
+        "recent": 0,
+        "pos": 8,
         "neg": 1,
         "centralHits": 0
       },
@@ -576,7 +576,7 @@
       "market_meta": {
         "mentions": 49,
         "recent": 23,
-        "pos": 26,
+        "pos": 28,
         "neg": 6,
         "centralHits": 34
       },
@@ -610,7 +610,7 @@
         "recent": 1,
         "pos": 4,
         "neg": 1,
-        "centralHits": 8
+        "centralHits": 7
       },
       "rank": 38,
       "delta_rank": 0
@@ -622,11 +622,11 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 46,
-        "recent": 1,
+        "mentions": 45,
+        "recent": 2,
         "pos": 20,
         "neg": 0,
-        "centralHits": 25
+        "centralHits": 24
       },
       "rank": 39,
       "delta_rank": 0
@@ -655,10 +655,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 15,
-        "pos": 18,
+        "recent": 14,
+        "pos": 19,
         "neg": 0,
-        "centralHits": 30
+        "centralHits": 29
       },
       "rank": 41,
       "delta_rank": 0
@@ -671,10 +671,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 49,
-        "recent": 0,
-        "pos": 27,
+        "recent": 1,
+        "pos": 26,
         "neg": 0,
-        "centralHits": 23
+        "centralHits": 22
       },
       "rank": 42,
       "delta_rank": 0
@@ -687,7 +687,7 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 0,
+        "recent": 1,
         "pos": 24,
         "neg": 0,
         "centralHits": 31
@@ -704,9 +704,9 @@
       "market_meta": {
         "mentions": 50,
         "recent": 19,
-        "pos": 30,
+        "pos": 29,
         "neg": 1,
-        "centralHits": 36
+        "centralHits": 35
       },
       "rank": 44,
       "delta_rank": 0
@@ -720,7 +720,7 @@
       "market_meta": {
         "mentions": 50,
         "recent": 2,
-        "pos": 30,
+        "pos": 31,
         "neg": 1,
         "centralHits": 18
       },
@@ -734,10 +734,10 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
+        "mentions": 47,
         "recent": 15,
-        "pos": 9,
-        "neg": 1,
+        "pos": 12,
+        "neg": 2,
         "centralHits": 8
       },
       "rank": 46,
@@ -752,7 +752,7 @@
       "market_meta": {
         "mentions": 48,
         "recent": 3,
-        "pos": 16,
+        "pos": 15,
         "neg": 0,
         "centralHits": 13
       },
@@ -766,11 +766,11 @@
       "score": 79,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 48,
-        "recent": 19,
-        "pos": 25,
+        "mentions": 47,
+        "recent": 17,
+        "pos": 23,
         "neg": 1,
-        "centralHits": 28
+        "centralHits": 26
       },
       "rank": 48,
       "delta_rank": 0
@@ -784,9 +784,9 @@
       "market_meta": {
         "mentions": 49,
         "recent": 3,
-        "pos": 22,
-        "neg": 3,
-        "centralHits": 18
+        "pos": 25,
+        "neg": 2,
+        "centralHits": 16
       },
       "rank": 49,
       "delta_rank": 0
@@ -802,7 +802,7 @@
         "recent": 0,
         "pos": 3,
         "neg": 1,
-        "centralHits": 8
+        "centralHits": 7
       },
       "rank": 50,
       "delta_rank": 0
@@ -815,7 +815,7 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 5,
+        "recent": 4,
         "pos": 19,
         "neg": 0,
         "centralHits": 11
@@ -831,8 +831,8 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 10,
-        "pos": 22,
+        "recent": 11,
+        "pos": 23,
         "neg": 0,
         "centralHits": 21
       },
@@ -846,9 +846,9 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 49,
-        "recent": 1,
-        "pos": 27,
+        "mentions": 50,
+        "recent": 2,
+        "pos": 28,
         "neg": 0,
         "centralHits": 33
       },
@@ -864,9 +864,9 @@
       "market_meta": {
         "mentions": 25,
         "recent": 0,
-        "pos": 13,
+        "pos": 14,
         "neg": 0,
-        "centralHits": 1
+        "centralHits": 2
       },
       "rank": 54,
       "delta_rank": 0
@@ -878,11 +878,11 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 48,
-        "recent": 10,
+        "mentions": 47,
+        "recent": 7,
         "pos": 20,
         "neg": 0,
-        "centralHits": 20
+        "centralHits": 17
       },
       "rank": 55,
       "delta_rank": 0
@@ -895,10 +895,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 5,
-        "pos": 9,
+        "recent": 4,
+        "pos": 12,
         "neg": 1,
-        "centralHits": 16
+        "centralHits": 18
       },
       "rank": 56,
       "delta_rank": 0
@@ -911,10 +911,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 48,
-        "recent": 6,
-        "pos": 20,
+        "recent": 7,
+        "pos": 17,
         "neg": 1,
-        "centralHits": 20
+        "centralHits": 18
       },
       "rank": 57,
       "delta_rank": 0
@@ -927,10 +927,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 49,
-        "recent": 10,
-        "pos": 30,
+        "recent": 9,
+        "pos": 33,
         "neg": 1,
-        "centralHits": 34
+        "centralHits": 33
       },
       "rank": 58,
       "delta_rank": 0
@@ -942,10 +942,10 @@
       "score": 78,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 47,
-        "recent": 2,
-        "pos": 18,
-        "neg": 1,
+        "mentions": 48,
+        "recent": 3,
+        "pos": 22,
+        "neg": 0,
         "centralHits": 39
       },
       "rank": 59,
@@ -958,11 +958,11 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 46,
-        "recent": 6,
+        "mentions": 45,
+        "recent": 8,
         "pos": 18,
         "neg": 0,
-        "centralHits": 21
+        "centralHits": 16
       },
       "rank": 60,
       "delta_rank": 0
@@ -976,7 +976,7 @@
       "market_meta": {
         "mentions": 40,
         "recent": 0,
-        "pos": 9,
+        "pos": 8,
         "neg": 0,
         "centralHits": 2
       },
@@ -992,8 +992,8 @@
       "market_meta": {
         "mentions": 50,
         "recent": 9,
-        "pos": 12,
-        "neg": 1,
+        "pos": 13,
+        "neg": 2,
         "centralHits": 9
       },
       "rank": 62,
@@ -1008,7 +1008,7 @@
       "market_meta": {
         "mentions": 26,
         "recent": 0,
-        "pos": 17,
+        "pos": 16,
         "neg": 0,
         "centralHits": 1
       },
@@ -1023,10 +1023,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 6,
-        "pos": 17,
+        "recent": 7,
+        "pos": 19,
         "neg": 0,
-        "centralHits": 25
+        "centralHits": 24
       },
       "rank": 64,
       "delta_rank": 0
@@ -1039,8 +1039,8 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 47,
-        "recent": 1,
-        "pos": 27,
+        "recent": 0,
+        "pos": 25,
         "neg": 0,
         "centralHits": 42
       },
@@ -1054,11 +1054,11 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 43,
-        "recent": 0,
-        "pos": 4,
+        "mentions": 45,
+        "recent": 2,
+        "pos": 6,
         "neg": 1,
-        "centralHits": 9
+        "centralHits": 10
       },
       "rank": 66,
       "delta_rank": 0
@@ -1070,11 +1070,11 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 37,
-        "recent": 4,
-        "pos": 7,
+        "mentions": 39,
+        "recent": 5,
+        "pos": 8,
         "neg": 0,
-        "centralHits": 4
+        "centralHits": 6
       },
       "rank": 67,
       "delta_rank": 0
@@ -1086,11 +1086,11 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 30,
-        "recent": 1,
-        "pos": 12,
+        "mentions": 28,
+        "recent": 2,
+        "pos": 11,
         "neg": 1,
-        "centralHits": 6
+        "centralHits": 5
       },
       "rank": 68,
       "delta_rank": 0
@@ -1102,11 +1102,11 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 32,
+        "mentions": 33,
         "recent": 0,
-        "pos": 38,
+        "pos": 40,
         "neg": 0,
-        "centralHits": 14
+        "centralHits": 16
       },
       "rank": 69,
       "delta_rank": 0
@@ -1150,11 +1150,11 @@
       "score": 77,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 27,
+        "mentions": 28,
         "recent": 0,
-        "pos": 19,
+        "pos": 20,
         "neg": 1,
-        "centralHits": 30
+        "centralHits": 32
       },
       "rank": 72,
       "delta_rank": 0
@@ -1198,11 +1198,11 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 47,
-        "recent": 5,
-        "pos": 27,
+        "mentions": 48,
+        "recent": 4,
+        "pos": 26,
         "neg": 0,
-        "centralHits": 28
+        "centralHits": 29
       },
       "rank": 75,
       "delta_rank": 0
@@ -1216,7 +1216,7 @@
       "market_meta": {
         "mentions": 48,
         "recent": 2,
-        "pos": 19,
+        "pos": 18,
         "neg": 4,
         "centralHits": 11
       },
@@ -1231,10 +1231,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 42,
-        "recent": 3,
-        "pos": 19,
+        "recent": 1,
+        "pos": 18,
         "neg": 0,
-        "centralHits": 13
+        "centralHits": 11
       },
       "rank": 77,
       "delta_rank": 0
@@ -1247,10 +1247,10 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 47,
-        "recent": 6,
-        "pos": 31,
+        "recent": 4,
+        "pos": 30,
         "neg": 0,
-        "centralHits": 6
+        "centralHits": 8
       },
       "rank": 78,
       "delta_rank": 0
@@ -1279,7 +1279,7 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 40,
-        "recent": 3,
+        "recent": 2,
         "pos": 19,
         "neg": 1,
         "centralHits": 9
@@ -1296,9 +1296,9 @@
       "market_meta": {
         "mentions": 37,
         "recent": 0,
-        "pos": 17,
+        "pos": 18,
         "neg": 0,
-        "centralHits": 5
+        "centralHits": 7
       },
       "rank": 81,
       "delta_rank": 0
@@ -1312,8 +1312,8 @@
       "market_meta": {
         "mentions": 49,
         "recent": 0,
-        "pos": 50,
-        "neg": 6,
+        "pos": 51,
+        "neg": 5,
         "centralHits": 16
       },
       "rank": 82,
@@ -1326,11 +1326,11 @@
       "score": 76,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 31,
+        "mentions": 30,
         "recent": 0,
-        "pos": 17,
+        "pos": 16,
         "neg": 0,
-        "centralHits": 3
+        "centralHits": 2
       },
       "rank": 83,
       "delta_rank": 0
@@ -1345,7 +1345,7 @@
         "mentions": 37,
         "recent": 0,
         "pos": 20,
-        "neg": 1,
+        "neg": 2,
         "centralHits": 2
       },
       "rank": 84,
@@ -1360,7 +1360,7 @@
       "market_meta": {
         "mentions": 41,
         "recent": 2,
-        "pos": 21,
+        "pos": 23,
         "neg": 0,
         "centralHits": 10
       },
@@ -1375,7 +1375,7 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 1,
+        "recent": 0,
         "pos": 19,
         "neg": 1,
         "centralHits": 28
@@ -1392,9 +1392,9 @@
       "market_meta": {
         "mentions": 48,
         "recent": 1,
-        "pos": 20,
+        "pos": 22,
         "neg": 2,
-        "centralHits": 30
+        "centralHits": 28
       },
       "rank": 87,
       "delta_rank": 0
@@ -1406,9 +1406,9 @@
       "score": 75,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 44,
+        "mentions": 46,
         "recent": 1,
-        "pos": 19,
+        "pos": 18,
         "neg": 0,
         "centralHits": 14
       },
@@ -1424,12 +1424,12 @@
       "market_meta": {
         "mentions": 16,
         "recent": 0,
-        "pos": 4,
+        "pos": 5,
         "neg": 0,
         "centralHits": 0
       },
       "rank": 89,
-      "delta_rank": 7
+      "delta_rank": 0
     },
     {
       "name": "Airbyte",
@@ -1438,30 +1438,30 @@
       "score": 75,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 29,
+        "mentions": 28,
         "recent": 1,
-        "pos": 27,
+        "pos": 26,
         "neg": 1,
         "centralHits": 2
       },
       "rank": 90,
-      "delta_rank": -1
+      "delta_rank": 0
     },
     {
       "name": "PagerDuty",
       "website": "https://www.pagerduty.com",
       "category": "IT Ops / Observability / SecOps",
       "score": 75,
-      "market_delta": 4,
+      "market_delta": 5,
       "market_meta": {
-        "mentions": 34,
-        "recent": 1,
-        "pos": 10,
+        "mentions": 37,
+        "recent": 2,
+        "pos": 11,
         "neg": 7,
         "centralHits": 1
       },
       "rank": 91,
-      "delta_rank": -1
+      "delta_rank": 0
     },
     {
       "name": "GE Digital",
@@ -1472,12 +1472,12 @@
       "market_meta": {
         "mentions": 50,
         "recent": 1,
-        "pos": 31,
+        "pos": 29,
         "neg": 0,
         "centralHits": 14
       },
       "rank": 92,
-      "delta_rank": -1
+      "delta_rank": 0
     },
     {
       "name": "Emerson AspenTech",
@@ -1487,13 +1487,29 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 25,
-        "recent": 2,
+        "recent": 1,
         "pos": 15,
         "neg": 3,
         "centralHits": 0
       },
       "rank": 93,
-      "delta_rank": -1
+      "delta_rank": 0
+    },
+    {
+      "name": "Cisco IoT",
+      "website": "https://www.cisco.com/c/en/us/solutions/internet-of-things/overview.html",
+      "category": "OT / IoT / Industry",
+      "score": 75,
+      "market_delta": 6,
+      "market_meta": {
+        "mentions": 50,
+        "recent": 11,
+        "pos": 28,
+        "neg": 0,
+        "centralHits": 21
+      },
+      "rank": 94,
+      "delta_rank": 5
     },
     {
       "name": "Reply.io",
@@ -1502,14 +1518,14 @@
       "score": 74,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 40,
-        "recent": 3,
-        "pos": 9,
-        "neg": 3,
-        "centralHits": 14
+        "mentions": 41,
+        "recent": 2,
+        "pos": 10,
+        "neg": 2,
+        "centralHits": 15
       },
-      "rank": 94,
-      "delta_rank": 0
+      "rank": 95,
+      "delta_rank": -1
     },
     {
       "name": "Klaviyo",
@@ -1519,13 +1535,13 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 50,
-        "recent": 4,
-        "pos": 13,
+        "recent": 3,
+        "pos": 14,
         "neg": 0,
-        "centralHits": 10
+        "centralHits": 9
       },
-      "rank": 95,
-      "delta_rank": 0
+      "rank": 96,
+      "delta_rank": -1
     },
     {
       "name": "Rockwell Automation FactoryTalk",
@@ -1534,14 +1550,14 @@
       "score": 74,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 34,
-        "recent": 7,
-        "pos": 16,
+        "mentions": 32,
+        "recent": 6,
+        "pos": 13,
         "neg": 0,
         "centralHits": 4
       },
-      "rank": 96,
-      "delta_rank": 1
+      "rank": 97,
+      "delta_rank": -1
     },
     {
       "name": "Honeywell Forge",
@@ -1550,14 +1566,14 @@
       "score": 74,
       "market_delta": 6,
       "market_meta": {
-        "mentions": 31,
+        "mentions": 33,
         "recent": 1,
-        "pos": 18,
+        "pos": 21,
         "neg": 2,
         "centralHits": 1
       },
-      "rank": 97,
-      "delta_rank": 1
+      "rank": 98,
+      "delta_rank": -1
     },
     {
       "name": "Mailchimp",
@@ -1568,28 +1584,12 @@
       "market_meta": {
         "mentions": 50,
         "recent": 2,
-        "pos": 11,
+        "pos": 12,
         "neg": 1,
-        "centralHits": 15
-      },
-      "rank": 98,
-      "delta_rank": 1
-    },
-    {
-      "name": "Cisco IoT",
-      "website": "https://www.cisco.com/c/en/us/solutions/internet-of-things/overview.html",
-      "category": "OT / IoT / Industry",
-      "score": 73,
-      "market_delta": 0,
-      "market_meta": {
-        "mentions": 0,
-        "recent": 0,
-        "pos": 0,
-        "neg": 0,
-        "centralHits": 0
+        "centralHits": 14
       },
       "rank": 99,
-      "delta_rank": -6
+      "delta_rank": -1
     },
     {
       "name": "IFTTT",
@@ -1599,7 +1599,7 @@
       "market_delta": 6,
       "market_meta": {
         "mentions": 27,
-        "recent": 1,
+        "recent": 0,
         "pos": 9,
         "neg": 1,
         "centralHits": 0
